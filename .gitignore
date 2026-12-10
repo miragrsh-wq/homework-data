@@ -1,2 +1,3 @@
 .ipynb_checkpoints/
 supermarket_sales_enriched.csv
+.env
